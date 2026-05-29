@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohan Kumar | AI & Data Science Portfolio</title>
+    <meta name="description" content="Portfolio of Mohan Kumar — B.Tech AI & Data Science. Python, Machine Learning, Full-Stack Development.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">MK<span class="logo-dot">.</span></a>
+        <button id="nav-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#skills-arena">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-badge anim-fade-up">
+                <span class="badge-pulse"></span>
+                Available for Opportunities
+            </div>
+            <h1 class="glitch anim-fade-up delay-1" data-text="MOHAN KUMAR">MOHAN KUMAR</h1>
+            <div class="typing-container anim-fade-up delay-2">
+                <span class="typing-prefix">&gt;&nbsp;</span>
+                <span id="typed-text"></span>
+                <span class="cursor-blink">|</span>
+            </div>
+            <p class="hero-desc anim-fade-up delay-3">
+                Artificial Intelligence & Data Science
+            </p>
+            <div class="hero-cta anim-fade-up delay-4">
+                <a href="#skills-arena" class="btn-primary">Explore My Skills</a>
+                <a href="#contact" class="btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator anim-fade-up delay-5">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Skills Arena -->
+    <section id="skills-arena">
+        <div class="section-header anim-reveal">
+            <span class="section-tag">// CAPABILITIES</span>
+            <h2>Zero-Gravity Skills Arena</h2>
+            <p class="skills-hint">⚡ Grab and throw my skills around</p>
+        </div>
+        <div id="physics-container">
+            <canvas id="skills-canvas"></canvas>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <div class="section-header anim-reveal">
+            <span class="section-tag">// WORK</span>
+            <h2>Featured Projects</h2>
+        </div>
+        <div class="timeline">
+            <!-- Project 1 -->
+            <div class="timeline-item anim-reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Mar 2026 — May 2026</div>
+                <div class="glass-card">
+                    <div class="card-header">
+                        <h3>Customer Segmentation &amp; Behavior Analysis</h3>
+                        <a href="https://food-analytics-ai-agent-gha7mv62nt3nf5raedkpha.streamlit.app" target="_blank" rel="noopener" class="card-link">Live ↗</a>
+                    </div>
+                    <p>Built a Python &amp; Streamlit platform for Customer Segmentation. Implemented K-Means Clustering and RFM analytics to categorize consumer data, integrated dual-model Gemini 2.5 Pro / Flash Lite for real-time sentiment analysis and business insights, backed by cloud architecture via Google Apps Script.</p>
+                    <div class="card-tags">
+                        <span>Python</span><span>Streamlit</span><span>K-Means</span><span>Gemini AI</span><span>RFM</span><span>Google Apps Script</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="timeline-item anim-reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Jan 2026 — Feb 2026</div>
+                <div class="glass-card">
+                    <div class="card-header">
+                        <h3>Digital Wellness &amp; Screen Time Dashboard</h3>
+                        <a href="https://statisticsproject-hpetkcrhhhzmtgqnxwpdjd.streamlit.app" target="_blank" rel="noopener" class="card-link">Live ↗</a>
+                    </div>
+                    <p>Developed an interactive Streamlit dashboard analyzing student digital wellness data (N=100). Applied descriptive statistics, Pearson / Spearman correlations, and Chi-Square tests to evaluate impacts of screen time on sleep duration and productivity.</p>
+                    <div class="card-tags">
+                        <span>Python</span><span>Streamlit</span><span>Statistics</span><span>Plotly</span><span>Pandas</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="timeline-item anim-reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Dec 2025 — Jan 2026</div>
+                <div class="glass-card">
+                    <div class="card-header">
+                        <h3>Deebsun Survey Solutions — Portfolio</h3>
+                    </div>
+                    <p>Implemented a serverless backend using Google Apps Script to handle HTTP POST requests from the frontend contact form. Automated data collection by connecting the website to a cloud-based database (Google Sheets) for real-time customer inquiry management.</p>
+                    <div class="card-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google Apps Script</span><span>Serverless</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education">
+        <div class="section-header anim-reveal">
+            <span class="section-tag">// EDUCATION</span>
+            <h2>Background</h2>
+        </div>
+        <div class="edu-grid">
+            <div class="glass-card edu-card anim-reveal">
+                <div class="edu-icon">🎓</div>
+                <h3>B.Tech — AI &amp; Data Science</h3>
+                <p class="edu-school">Vetri Vinayaha College of Engineering and Technology</p>
+                <p class="edu-year">Year of Passing: 2026</p>
+            </div>
+            <div class="glass-card edu-card anim-reveal">
+                <div class="edu-icon">📜</div>
+                <h3>Certifications</h3>
+                <ul class="cert-list">
+                    <li>Python Programming <span class="cert-org">— SD Pro Solutions</span></li>
+                    <li>UI/UX Design <span class="cert-org">— SD Pro Solutions</span></li>
+                    <li>Data Analytics <span class="cert-org">— SD Pro Solutions</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="contact-inner anim-reveal">
+            <span class="section-tag">// SAY HELLO</span>
+            <h2>Let's Build Something<br><span class="text-gradient">Together.</span></h2>
+            <p class="contact-desc">I'm currently looking for internship opportunities. If you'd like to collaborate or have a role in mind — let's talk.</p>
+            <div class="contact-buttons">
+                <a href="tel:+919342588703" class="magnetic-btn btn-outline" id="btn-phone">
+                    <span>📱 +91 93425 88703</span>
+                </a>
+                <a href="mailto:mohankumaraoffl@gmail.com" class="magnetic-btn btn-primary" id="btn-email">
+                    <span>✉ Email Me</span>
+                </a>
+                <a href="https://www.linkedin.com/in/mohan-btech" target="_blank" rel="noopener" class="magnetic-btn btn-outline" id="btn-linkedin">
+                    <span>in LinkedIn</span>
+                </a>
+                <a href="https://github.com/mohankumaraoffl-cmyk" target="_blank" rel="noopener" class="magnetic-btn btn-outline" id="btn-github">
+                    <span>⌘ GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2026 Mohan Kumar. Crafted with passion &amp; physics.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.20.0/matter.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
